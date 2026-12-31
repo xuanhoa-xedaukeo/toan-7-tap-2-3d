@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bài 24. Biểu thức đại số | Toán 7 Tập 2 · Xuân Hoà Website</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-lesson-id="bai-24">
+  <header class="site-header">
+  <div class="header-inner">
+    <a href="index.html" class="brand-link">
+      <div class="avatar-xh" aria-hidden="true">XH</div>
+      <div class="brand-meta">
+        <div class="brand-top">
+          <span class="badge-yellow">TOÁN 7 · TẬP HAI</span>
+          <span class="brand-title">XUÂN HOÀ WEBSITE</span>
+        </div>
+        <div class="brand-sub">Hưng Phát · Kết nối tri thức với cuộc sống</div>
+      </div>
+    </a>
+    <nav class="header-actions" aria-label="Điều hướng chính">
+      <a href="index.html" class="nav-pill">🏠 Trang chủ</a>
+      <a href="bai-20.html" class="nav-pill">📘 Bài 20 (Mẫu 100%)</a>
+      <a href="thuc-hanh-on-tap.html" class="nav-pill">🧪 Thực hành &amp; Ôn tập</a>
+    </nav>
+  </div>
+</header>
+  <main class="container">
+    <section class="lesson-hero">
+      <div>
+        <div class="lesson-hero-meta">
+          <span class="chip sky">Chương VII · Biểu thức đại số và đa thức một biến</span>
+          <span class="chip sun">SGK tr. 22–24</span>
+          <span class="chip sun">📘 Đã đủ khung chuẩn &amp; lời giải</span>
+        </div>
+        <h1>Bài 24. Biểu thức đại số</h1>
+        <p>Phân biệt biểu thức số và biểu thức đại số, biết tính giá trị của biểu thức khi thay biến bằng số.</p>
+      </div>
+      <img src="assets/images/ch7-algebra.jpg" alt="Bài 24. Biểu thức đại số">
+    </section>
+
+    <div class="audio-bar" role="region" aria-label="Trình phát giọng đọc MP3">
+      <button type="button" class="audio-play-btn" id="audioPlayBtn">▶ Nghe giảng</button>
+      <div class="audio-track-info">
+        <div class="audio-track-title" id="audioTrackTitle">Bài 24. Biểu thức đại số</div>
+        <div class="audio-track-sub" id="audioTrackSub">Giọng đọc MP3 · Tiếng Việt</div>
+      </div>
+      <div class="audio-seek-wrap">
+        <input type="range" class="audio-seek" id="audioSeek" min="0" max="100" value="0" aria-label="Tua âm thanh">
+        <span class="audio-time" id="audioTime">00:00 / 00:00</span>
+      </div>
+      <div class="audio-controls-right">
+        <button type="button" class="speed-btn" data-speed="0.85">0.85x</button>
+        <button type="button" class="speed-btn active" data-speed="1">1.0x</button>
+        <button type="button" class="speed-btn" data-speed="1.15">1.15x</button>
+        <button type="button" class="sfx-btn active" id="sfxToggleBtn">🔊 Âm lật giấy: BẬT</button>
+      </div>
+      <audio id="lessonAudio" preload="metadata"></audio>
+    </div>
+
+    <div class="pill-tabs" role="tablist" aria-label="Tiến trình bài học">
+      <button type="button" class="pill-tab active" role="tab" aria-selected="true" data-tab="mo-dau" data-audio="assets/audio/bai-24_mo-dau.mp3" data-audio-title="Bài 24. Biểu thức đại số · 🚀 1. Mở đầu">🚀 1. Mở đầu</button><button type="button" class="pill-tab" role="tab" aria-selected="false" data-tab="kham-pha" data-audio="assets/audio/bai-24_kham-pha.mp3" data-audio-title="Bài 24. Biểu thức đại số · 🌟 2. Khám phá">🌟 2. Khám phá</button><button type="button" class="pill-tab" role="tab" aria-selected="false" data-tab="vi-du" data-audio="assets/audio/bai-24_vi-du.mp3" data-audio-title="Bài 24. Biểu thức đại số · ✏️ 3. Ví dụ &amp; Luyện tập">✏️ 3. Ví dụ & Luyện tập</button><button type="button" class="pill-tab" role="tab" aria-selected="false" data-tab="van-dung" data-audio="assets/audio/bai-24_van-dung.mp3" data-audio-title="Bài 24. Biểu thức đại số · 🌍 4. Vận dụng &amp; Bài tập">🌍 4. Vận dụng & Bài tập</button><button type="button" class="pill-tab" role="tab" aria-selected="false" data-tab="thuc-hanh" data-audio="assets/audio/bai-24_thuc-hanh.mp3" data-audio-title="Bài 24. Biểu thức đại số · 🎮 5. Thực hành &amp; Ghép cặp">🎮 5. Thực hành & Ghép cặp</button>
+    </div>
+
+    <div class="book-stage">
+      <div class="book-shell" id="bookShell">
+        <section class="tab-panel active" data-panel="mo-dau"><h2 class="panel-heading">🚀 Khởi động &amp; Mục tiêu bài học</h2>
+<div class="two-col">
+  <div class="box theory">
+    <h3>🎯 Mục tiêu trọng tâm (SGK tr. 22–24)</h3>
+    <p>Phân biệt biểu thức số và biểu thức đại số, biết tính giá trị của biểu thức khi thay biến bằng số.</p>
+  </div>
+  <div class="box golden">
+    <h3>💡 Gợi ý học nhanh 20 phút</h3>
+    <ol>
+      <li>Nghe giảng MP3 và đọc khung kiến thức cần nhớ.</li>
+      <li>Tự nhẩm lời giải ở mục Ví dụ trước khi bấm xem đáp án.</li>
+      <li>Thử ngay Phòng thí nghiệm tương tác &amp; trò chơi ghép cặp 3D!</li>
+    </ol>
+  </div>
+</div></section><section class="tab-panel" data-panel="kham-pha"><h2 class="panel-heading">🌟 Kiến thức cần nhớ</h2>
+<div class="box theory">
+  <h3>📘 Trọng tâm lí thuyết (SGK tr. 22–24)</h3>
+  <p>Biểu thức đại số có chứa chữ (biến) đại diện cho các số. Để tính giá trị tại một số cho trước, ta thay chữ bằng số rồi tính toán cẩn thận.</p>
+</div>
+<div class="box activity">
+  <h3>🧠 Mẹo ghi nhớ nhanh</h3>
+  <p>Hãy liên hệ kiến thức này với các hình ảnh quen thuộc quanh em (chia phần, đo đạc, trò chơi xúc xắc, chiếc hộp quà) để nhớ lâu và dễ áp dụng khi làm bài kiểm tra.</p>
+</div></section><section class="tab-panel" data-panel="vi-du"><h2 class="panel-heading">✏️ Ví dụ &amp; Luyện tập từng bước</h2>
+<div class="box theory">
+  <h3>📌 Ví dụ minh họa</h3>
+  <p>Tính giá trị của biểu thức A = 3x - 2y tại x = 4, y = -1.</p>
+  <button type="button" class="sol-toggle">💡 Xem lời giải từng bước</button><div class="sol-body"><p>Thay x = 4, y = -1 vào A: A = 3·4 - 2·(-1) = 12 + 2 = 14.</p></div>
+</div>
+<div class="box activity">
+  <h3>✍️ Tự luyện nhanh</h3>
+  <p>Hưng Phát hãy tự thay đổi một con số trong ví dụ trên, tự giải ra nháp rồi kiểm tra lại bằng Phòng thí nghiệm ở Tab 5 nhé!</p>
+</div></section><section class="tab-panel" data-panel="van-dung"><h2 class="panel-heading">🌍 Vận dụng thực tế &amp; Bài tập củng cố</h2>
+<div class="box golden">
+  <h3>🚀 Bài toán vận dụng</h3>
+  <p>Viết biểu thức biểu thị chu vi hình chữ nhật có chiều dài a và chiều rộng b.</p>
+  <button type="button" class="sol-toggle">💡 Xem lời giải từng bước</button><div class="sol-body"><p>Chu vi hình chữ nhật là P = 2 · (a + b).</p></div>
+</div>
+<div class="box fun">
+  <h3>📝 Ghi chú bổ sung SGK</h3>
+  <p>Đây là khung chuẩn bám sát CT GDPT 2018. Khi bạn gửi thêm ảnh chụp các trang SGK tương ứng (22–24), mình có thể mở rộng chi tiết từng HĐ và từng bài tập 100% giống Bài 20.</p>
+</div></section><section class="tab-panel" data-panel="thuc-hanh"><h2 class="panel-heading">🎮 Thực hành tương tác &amp; Trò chơi ghép cặp</h2>
+<div class="lab-card">
+  <h3>🧪 Phòng thí nghiệm Chương VII: Máy tính giá trị đa thức P(x) = ax² + bx + c</h3>
+  <p>Thử nhập các hệ số <b>a, b, c</b> và giá trị <b>x</b> để tính nhanh <b>P(x)</b> và kiểm tra xem <b>x</b> có phải là nghiệm không!</p>
+  <div class="lab-grid">
+    <label>a <input class="lab-input" type="number" step="any" id="polyA" value="1"></label>
+    <label>b <input class="lab-input" type="number" step="any" id="polyB" value="-5"></label>
+    <label>c <input class="lab-input" type="number" step="any" id="polyC" value="6"></label>
+    <label>x <input class="lab-input" type="number" step="any" id="polyX" value="2"></label>
+    <button type="button" class="btn-3d sky" id="polyCalcBtn">Tính P(x)</button>
+  </div>
+  <div class="lab-result" id="polyResult">Ví dụ: với P(x) = x² - 5x + 6, bấm tính tại x = 2 để kiểm tra nghiệm!</div>
+</div>
+<div class="box fun">
+  <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;">
+    <h3 style="margin:0;">🃏 Trò chơi lật thẻ ghép cặp 3D</h3>
+    <button type="button" class="btn-3d ghost" id="memoryResetBtn">🔄 Trộn lại</button>
+  </div>
+  <p id="memoryStatus" style="margin:8px 0 0;font-weight:700;color:#075985;">Đã ghép: 0/4 cặp · Số lượt: 0</p>
+  <div class="memory-grid" id="memoryGrid"></div>
+</div></section>
+        <div class="book-nav-row">
+          <button type="button" class="btn-3d ghost" id="prevTabBtn">◀ Lật về trang trước</button>
+          <button type="button" class="btn-3d mint" id="nextTabBtn">Lật sang trang tiếp ▶</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="complete-toggle-row">
+      <button type="button" class="btn-3d sky" id="markCompleteBtn">☆ Đánh dấu hoàn thành bài học</button>
+    </div>
+
+    <nav class="lesson-pager" aria-label="Chuyển bài học">
+      <a href="bai-23.html" class="btn-3d ghost">← Bài 23. Đại lượng tỉ lệ nghịch</a>
+      <a href="index.html" class="btn-3d sun">🏠 Mục lục toàn sách</a>
+      <a href="bai-25.html" class="btn-3d sky">Bài 25. Đa thức một biến →</a>
+    </nav>
+  </main>
+
+  <button type="button" class="ai-fab" id="aiFab" aria-label="Mở Trợ lý Hỏi AI Xuân Hoà">
+  🤖 Hỏi AI · Xuân Hoà
+</button>
+<aside class="ai-drawer" id="aiDrawer" aria-label="Trợ lý học tập offline">
+  <div class="ai-head">
+    <div>
+      <strong>Trợ lý AI · Xuân Hoà</strong>
+      <small>Hỗ trợ offline · Bài 24. Biểu thức đại số</small>
+    </div>
+    <button type="button" class="ai-close" id="aiClose" aria-label="Đóng">✕</button>
+  </div>
+  <div class="ai-messages" id="aiMessages">
+    <div class="ai-msg bot">Chào Hưng Phát! Mình sẵn sàng giải đáp nhanh trọng tâm của <b>Bài 24. Biểu thức đại số</b>. Bạn bấm gợi ý bên dưới hoặc gõ câu hỏi nhé!</div>
+  </div>
+  <div class="ai-quick" id="aiQuick"></div>
+  <form class="ai-form" id="aiForm">
+    <input type="text" id="aiInput" placeholder="Hỏi công thức, ví dụ, mẹo nhớ..." autocomplete="off">
+    <button type="submit">Gửi</button>
+  </form>
+</aside>
+  <footer class="site-footer">
+  <div class="footer-card">
+    <div class="footer-brand">Xuân Hoà Website — KHƠI NGUỒN TRI THỨC</div>
+    <div class="footer-standard">Chuẩn CT GDPT 2018 · Bộ GD&amp;ĐT (Thông tư 32/2018/TT-BGDĐT)</div>
+    <div class="footer-note">Tài liệu học tập 3D tương tác môn Toán lớp 7 · Tập hai (Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, tái bản lần thứ tư) dành riêng cho Hưng Phát.</div>
+  </div>
+</footer>
+
+  <script>
+    window.LESSON_PAIRS = [["Biến số", "Chữ thay cho số"], ["P = 2(a+b)", "Chu vi HCN"], ["A = 3x tại x=4", "12"], ["S = a·b", "Diện tích HCN"]];
+    window.LESSON_AI_FAQ = [{"label": "Trọng tâm bài này?", "keys": ["trọng tâm", "công thức", "là gì"], "ans": "Phân biệt biểu thức số và biểu thức đại số, biết tính giá trị của biểu thức khi thay biến bằng số."}, {"label": "Gợi ý ví dụ", "keys": ["ví dụ", "giải", "mẹo"], "ans": "Thay x = 4, y = -1 vào A: A = 3·4 - 2·(-1) = 12 + 2 = 14."}, {"label": "Bài vận dụng", "keys": ["vận dụng", "thực tế"], "ans": "Chu vi hình chữ nhật là P = 2 · (a + b)."}];
+  </script>
+  <script src="assets/js/core.js"></script>
+</body>
+</html>

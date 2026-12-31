@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bài 32. Quan hệ giữa đường vuông góc và đường xiên | Toán 7 Tập 2 · Xuân Hoà Website</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-lesson-id="bai-32">
+  <header class="site-header">
+  <div class="header-inner">
+    <a href="index.html" class="brand-link">
+      <div class="avatar-xh" aria-hidden="true">XH</div>
+      <div class="brand-meta">
+        <div class="brand-top">
+          <span class="badge-yellow">TOÁN 7 · TẬP HAI</span>
+          <span class="brand-title">XUÂN HOÀ WEBSITE</span>
+        </div>
+        <div class="brand-sub">Hưng Phát · Kết nối tri thức với cuộc sống</div>
+      </div>
+    </a>
+    <nav class="header-actions" aria-label="Điều hướng chính">
+      <a href="index.html" class="nav-pill">🏠 Trang chủ</a>
+      <a href="bai-20.html" class="nav-pill">📘 Bài 20 (Mẫu 100%)</a>
+      <a href="thuc-hanh-on-tap.html" class="nav-pill">🧪 Thực hành &amp; Ôn tập</a>
+    </nav>
+  </div>
+</header>
+  <main class="container">
+    <section class="lesson-hero">
+      <div>
+        <div class="lesson-hero-meta">
+          <span class="chip sky">Chương IX · Quan hệ giữa các yếu tố trong một tam giác</span>
+          <span class="chip sun">SGK tr. 63–65</span>
+          <span class="chip sun">📘 Đã đủ khung chuẩn &amp; lời giải</span>
+        </div>
+        <h1>Bài 32. Quan hệ giữa đường vuông góc và đường xiên</h1>
+        <p>Chứng minh và vận dụng tính chất đường vuông góc là đường ngắn nhất trong các đường nối từ một điểm đến một đường thẳng.</p>
+      </div>
+      <img src="assets/images/ch9-triangle.jpg" alt="Bài 32. Quan hệ giữa đường vuông góc và đường xiên">
+    </section>
+
+    <div class="audio-bar" role="region" aria-label="Trình phát giọng đọc MP3">
+      <button type="button" class="audio-play-btn" id="audioPlayBtn">▶ Nghe giảng</button>
+      <div class="audio-track-info">
+        <div class="audio-track-title" id="audioTrackTitle">Bài 32. Quan hệ giữa đường vuông góc và đường xiên</div>
+        <div class="audio-track-sub" id="audioTrackSub">Giọng đọc MP3 · Tiếng Việt</div>
+      </div>
+      <div class="audio-seek-wrap">
+        <input type="range" class="audio-seek" id="audioSeek" min="0" max="100" value="0" aria-label="Tua âm thanh">
+        <span class="audio-time" id="audioTime">00:00 / 00:00</span>
+      </div>
+      <div class="audio-controls-right">
+        <button type="button" class="speed-btn" data-speed="0.85">0.85x</button>
+        <button type="button" class="speed-btn active" data-speed="1">1.0x</button>
+        <button type="button" class="speed-btn" data-speed="1.15">1.15x</button>
+        <button type="button" class="sfx-btn active" id="sfxToggleBtn">🔊 Âm lật giấy: BẬT</button>
+      </div>
+      <audio id="lessonAudio" preload="metadata"></audio>
+    </div>
+
+    <div class="pill-tabs" role="tablist" aria-label="Tiến trình bài học">
+      <button type="button" class="pill-tab active" role="tab" aria-selected="true" data-tab="mo-dau" data-audio="assets/audio/bai-32_mo-dau.mp3" data-audio-title="Bài 32. Quan hệ giữa đường vuông góc và đường xiên · 🚀 1. Mở đầu">🚀 1. Mở đầu</button><button type="button" class="pill-tab" role="tab" aria-selected="false" data-tab="kham-pha" data-audio="assets/audio/bai-32_kham-pha.mp3" data-audio-title="Bài 32. Quan hệ giữa đường vuông góc và đường xiên · 🌟 2. Khám phá">🌟 2. Khám phá</button><button type="button" class="pill-tab" role="tab" aria-selected="false" data-tab="vi-du" data-audio="assets/audio/bai-32_vi-du.mp3" data-audio-title="Bài 32. Quan hệ giữa đường vuông góc và đường xiên · ✏️ 3. Ví dụ &amp; Luyện tập">✏️ 3. Ví dụ & Luyện tập</button><button type="button" class="pill-tab" role="tab" aria-selected="false" data-tab="van-dung" data-audio="assets/audio/bai-32_van-dung.mp3" data-audio-title="Bài 32. Quan hệ giữa đường vuông góc và đường xiên · 🌍 4. Vận dụng &amp; Bài tập">🌍 4. Vận dụng & Bài tập</button><button type="button" class="pill-tab" role="tab" aria-selected="false" data-tab="thuc-hanh" data-audio="assets/audio/bai-32_thuc-hanh.mp3" data-audio-title="Bài 32. Quan hệ giữa đường vuông góc và đường xiên · 🎮 5. Thực hành &amp; Ghép cặp">🎮 5. Thực hành & Ghép cặp</button>
+    </div>
+
+    <div class="book-stage">
+      <div class="book-shell" id="bookShell">
+        <section class="tab-panel active" data-panel="mo-dau"><h2 class="panel-heading">🚀 Khởi động &amp; Mục tiêu bài học</h2>
+<div class="two-col">
+  <div class="box theory">
+    <h3>🎯 Mục tiêu trọng tâm (SGK tr. 63–65)</h3>
+    <p>Chứng minh và vận dụng tính chất đường vuông góc là đường ngắn nhất trong các đường nối từ một điểm đến một đường thẳng.</p>
+  </div>
+  <div class="box golden">
+    <h3>💡 Gợi ý học nhanh 20 phút</h3>
+    <ol>
+      <li>Nghe giảng MP3 và đọc khung kiến thức cần nhớ.</li>
+      <li>Tự nhẩm lời giải ở mục Ví dụ trước khi bấm xem đáp án.</li>
+      <li>Thử ngay Phòng thí nghiệm tương tác &amp; trò chơi ghép cặp 3D!</li>
+    </ol>
+  </div>
+</div></section><section class="tab-panel" data-panel="kham-pha"><h2 class="panel-heading">🌟 Kiến thức cần nhớ</h2>
+<div class="box theory">
+  <h3>📘 Trọng tâm lí thuyết (SGK tr. 63–65)</h3>
+  <p>Trong các đường xiên và đường vuông góc kẻ từ một điểm ở ngoài một đường thẳng đến đường thẳng đó, <b>đường vuông góc là đường ngắn nhất</b>.</p>
+</div>
+<div class="box activity">
+  <h3>🧠 Mẹo ghi nhớ nhanh</h3>
+  <p>Hãy liên hệ kiến thức này với các hình ảnh quen thuộc quanh em (chia phần, đo đạc, trò chơi xúc xắc, chiếc hộp quà) để nhớ lâu và dễ áp dụng khi làm bài kiểm tra.</p>
+</div></section><section class="tab-panel" data-panel="vi-du"><h2 class="panel-heading">✏️ Ví dụ &amp; Luyện tập từng bước</h2>
+<div class="box theory">
+  <h3>📌 Ví dụ minh họa</h3>
+  <p>Từ điểm A ngoài đường thẳng d, kẻ AH ⊥ d và đường xiên AB (B ≠ H). So sánh AH và AB.</p>
+  <button type="button" class="sol-toggle">💡 Xem lời giải từng bước</button><div class="sol-body"><p>Trong △AHB vuông tại H, cạnh huyền AB lớn hơn cạnh góc vuông AH, do đó AH < AB.</p></div>
+</div>
+<div class="box activity">
+  <h3>✍️ Tự luyện nhanh</h3>
+  <p>Hưng Phát hãy tự thay đổi một con số trong ví dụ trên, tự giải ra nháp rồi kiểm tra lại bằng Phòng thí nghiệm ở Tab 5 nhé!</p>
+</div></section><section class="tab-panel" data-panel="van-dung"><h2 class="panel-heading">🌍 Vận dụng thực tế &amp; Bài tập củng cố</h2>
+<div class="box golden">
+  <h3>🚀 Bài toán vận dụng</h3>
+  <p>Tại sao khi bơi qua một con sông thẳng, người ta nên bơi vuông góc với bờ để ngắn nhất?</p>
+  <button type="button" class="sol-toggle">💡 Xem lời giải từng bước</button><div class="sol-body"><p>Vì đoạn đường vuông góc từ điểm xuất phát đến bờ bên kia luôn ngắn hơn mọi đường xiên.</p></div>
+</div>
+<div class="box fun">
+  <h3>📝 Ghi chú bổ sung SGK</h3>
+  <p>Đây là khung chuẩn bám sát CT GDPT 2018. Khi bạn gửi thêm ảnh chụp các trang SGK tương ứng (63–65), mình có thể mở rộng chi tiết từng HĐ và từng bài tập 100% giống Bài 20.</p>
+</div></section><section class="tab-panel" data-panel="thuc-hanh"><h2 class="panel-heading">🎮 Thực hành tương tác &amp; Trò chơi ghép cặp</h2>
+<div class="lab-card">
+  <h3>📐 Phòng thí nghiệm Chương IX: Kiểm tra bất đẳng thức tam giác</h3>
+  <p>Nhập độ dài 3 đoạn thẳng <b>a, b, c</b> để kiểm tra xem chúng có ghép thành một tam giác không và nhận diện loại tam giác.</p>
+  <div class="lab-grid">
+    <label>a <input class="lab-input" type="number" step="any" id="triA" value="3"></label>
+    <label>b <input class="lab-input" type="number" step="any" id="triB" value="4"></label>
+    <label>c <input class="lab-input" type="number" step="any" id="triC" value="5"></label>
+    <button type="button" class="btn-3d sky" id="triCheckBtn">Kiểm tra</button>
+  </div>
+  <div class="lab-result" id="triResult">Thử nhập (3, 4, 5) hoặc (2, 3, 6) để so sánh!</div>
+</div>
+<div class="box fun">
+  <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;">
+    <h3 style="margin:0;">🃏 Trò chơi lật thẻ ghép cặp 3D</h3>
+    <button type="button" class="btn-3d ghost" id="memoryResetBtn">🔄 Trộn lại</button>
+  </div>
+  <p id="memoryStatus" style="margin:8px 0 0;font-weight:700;color:#075985;">Đã ghép: 0/4 cặp · Số lượt: 0</p>
+  <div class="memory-grid" id="memoryGrid"></div>
+</div></section>
+        <div class="book-nav-row">
+          <button type="button" class="btn-3d ghost" id="prevTabBtn">◀ Lật về trang trước</button>
+          <button type="button" class="btn-3d mint" id="nextTabBtn">Lật sang trang tiếp ▶</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="complete-toggle-row">
+      <button type="button" class="btn-3d sky" id="markCompleteBtn">☆ Đánh dấu hoàn thành bài học</button>
+    </div>
+
+    <nav class="lesson-pager" aria-label="Chuyển bài học">
+      <a href="bai-31.html" class="btn-3d ghost">← Bài 31. Quan hệ giữa góc và cạnh đối diện trong một tam giác</a>
+      <a href="index.html" class="btn-3d sun">🏠 Mục lục toàn sách</a>
+      <a href="bai-33.html" class="btn-3d sky">Bài 33. Quan hệ giữa ba cạnh của một tam giác →</a>
+    </nav>
+  </main>
+
+  <button type="button" class="ai-fab" id="aiFab" aria-label="Mở Trợ lý Hỏi AI Xuân Hoà">
+  🤖 Hỏi AI · Xuân Hoà
+</button>
+<aside class="ai-drawer" id="aiDrawer" aria-label="Trợ lý học tập offline">
+  <div class="ai-head">
+    <div>
+      <strong>Trợ lý AI · Xuân Hoà</strong>
+      <small>Hỗ trợ offline · Bài 32. Quan hệ giữa đường vuông góc và đường xiên</small>
+    </div>
+    <button type="button" class="ai-close" id="aiClose" aria-label="Đóng">✕</button>
+  </div>
+  <div class="ai-messages" id="aiMessages">
+    <div class="ai-msg bot">Chào Hưng Phát! Mình sẵn sàng giải đáp nhanh trọng tâm của <b>Bài 32. Quan hệ giữa đường vuông góc và đường xiên</b>. Bạn bấm gợi ý bên dưới hoặc gõ câu hỏi nhé!</div>
+  </div>
+  <div class="ai-quick" id="aiQuick"></div>
+  <form class="ai-form" id="aiForm">
+    <input type="text" id="aiInput" placeholder="Hỏi công thức, ví dụ, mẹo nhớ..." autocomplete="off">
+    <button type="submit">Gửi</button>
+  </form>
+</aside>
+  <footer class="site-footer">
+  <div class="footer-card">
+    <div class="footer-brand">Xuân Hoà Website — KHƠI NGUỒN TRI THỨC</div>
+    <div class="footer-standard">Chuẩn CT GDPT 2018 · Bộ GD&amp;ĐT (Thông tư 32/2018/TT-BGDĐT)</div>
+    <div class="footer-note">Tài liệu học tập 3D tương tác môn Toán lớp 7 · Tập hai (Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, tái bản lần thứ tư) dành riêng cho Hưng Phát.</div>
+  </div>
+</footer>
+
+  <script>
+    window.LESSON_PAIRS = [["Đường ngắn nhất", "Đường vuông góc"], ["Cạnh huyền", "> Cạnh góc vuông"], ["AH ⊥ d", "Khoảng cách từ A đến d"], ["Đường xiên", "AB > AH"]];
+    window.LESSON_AI_FAQ = [{"label": "Trọng tâm bài này?", "keys": ["trọng tâm", "công thức", "là gì"], "ans": "Chứng minh và vận dụng tính chất đường vuông góc là đường ngắn nhất trong các đường nối từ một điểm đến một đường thẳng."}, {"label": "Gợi ý ví dụ", "keys": ["ví dụ", "giải", "mẹo"], "ans": "Trong △AHB vuông tại H, cạnh huyền AB lớn hơn cạnh góc vuông AH, do đó AH < AB."}, {"label": "Bài vận dụng", "keys": ["vận dụng", "thực tế"], "ans": "Vì đoạn đường vuông góc từ điểm xuất phát đến bờ bên kia luôn ngắn hơn mọi đường xiên."}];
+  </script>
+  <script src="assets/js/core.js"></script>
+</body>
+</html>
