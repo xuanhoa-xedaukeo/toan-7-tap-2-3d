@@ -39,7 +39,7 @@ Website bài giảng sách lật 3D tương tác môn **Toán lớp 7 · Tập h
 
 | Tệp | Nội dung bài học | Trang SGK | Trạng thái |
 | :--- | :--- | :---: | :--- |
-| `index.html` | Trang chủ, Mục lục 3D, Lộ trình 4 bước 20 phút/ngày | 1–115 | ✅ Hoàn thiện 100% |
+| `index.html` | Trang chủ, Mục lục 3D, Lộ trình học sâu 4 bước 45 phút/ngày | 1–115 | ✅ Hoàn thiện 100% |
 | `bai-20.html` | Bài 20. Tỉ lệ thức (HĐ1–3, VD1–2, LT1–2, Tranh luận, Mỹ Đình, Lá cờ, Bánh chưng, BT 6.1–6.6, Em có biết?) | 4–7 | ✅ Chi tiết 100% SGK gốc |
 | `bai-21.html` | Bài 21. Tính chất của dãy tỉ số bằng nhau + Luyện tập chung | 8–10 | 📘 Khung chuẩn đầy đủ + audio + game |
 | `bai-22.html` | Bài 22. Đại lượng tỉ lệ thuận | 11–14 | 📘 Khung chuẩn đầy đủ + audio + game |
