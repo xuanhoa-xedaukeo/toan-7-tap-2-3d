@@ -1131,6 +1131,113 @@ button, input, select {
   font-weight: 600;
 }
 
+/* ==================== CÂU HỎI GỢI MỞ TƯƠNG TÁC ==================== */
+.quiz-box {
+  background: linear-gradient(135deg, #fffdf7 0%, #f0f9ff 100%);
+  border: 2px solid var(--sky-400);
+  border-radius: var(--radius-md);
+  padding: 20px;
+  margin: 18px 0;
+  box-shadow: var(--shadow-sm);
+}
+
+.quiz-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.quiz-score {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 12px;
+  border-radius: 999px;
+  background: var(--sun-200);
+  color: var(--ink-900);
+  font-size: 12.5px;
+  font-weight: 800;
+}
+
+.quiz-item {
+  background: var(--white);
+  border: 1.5px solid var(--sky-100);
+  border-radius: 14px;
+  padding: 14px 16px;
+  margin-bottom: 12px;
+}
+
+.quiz-item:last-child {
+  margin-bottom: 0;
+}
+
+.quiz-q {
+  font-weight: 800;
+  color: var(--sky-900);
+  margin: 0 0 10px;
+  font-size: 14.5px;
+}
+
+.quiz-opts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: 8px;
+}
+
+.quiz-opt {
+  text-align: left;
+  padding: 10px 12px;
+  border-radius: 11px;
+  border: 1.5px solid var(--sky-200);
+  background: var(--sky-50);
+  color: var(--ink-900);
+  font-size: 13.5px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.16s ease;
+}
+
+.quiz-opt:hover {
+  background: var(--sky-100);
+  transform: translateY(-1px);
+}
+
+.quiz-opt.is-correct {
+  background: var(--mint-100);
+  border-color: var(--mint-500);
+  color: var(--mint-700);
+}
+
+.quiz-opt.is-wrong {
+  background: var(--coral-100);
+  border-color: var(--coral-500);
+  color: #9f1239;
+}
+
+.quiz-explain {
+  display: none;
+  margin-top: 10px;
+  padding: 10px 13px;
+  border-radius: 10px;
+  font-size: 13.5px;
+  line-height: 1.55;
+  background: var(--cream-100);
+  border-left: 4px solid var(--sun-500);
+  color: var(--ink-900);
+}
+
+.quiz-explain.show {
+  display: block;
+  animation: fadeSlide 0.25s ease;
+}
+
+.quiz-explain.good {
+  background: var(--mint-50);
+  border-left-color: var(--mint-500);
+}
+
 @keyframes fadeSlide {
   from { opacity: 0; transform: translateY(-4px); }
   to { opacity: 1; transform: translateY(0); }

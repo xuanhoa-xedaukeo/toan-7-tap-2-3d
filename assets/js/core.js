@@ -334,6 +334,53 @@
     });
   }
 
+  /* ---------------- Câu hỏi gợi mở & giải thích ngay ---------------- */
+  function initGuidingQuiz() {
+    document.querySelectorAll(".quiz-box").forEach(function (box) {
+      const items = Array.from(box.querySelectorAll(".quiz-item"));
+      const scoreEl = box.querySelector(".js-quiz-score");
+      const solvedCorrect = new Set();
+
+      function updateScore() {
+        if (scoreEl) {
+          scoreEl.textContent = "Đã hiểu đúng: " + solvedCorrect.size + "/" + items.length + " câu";
+        }
+      }
+
+      items.forEach(function (item, idx) {
+        const opts = Array.from(item.querySelectorAll(".quiz-opt"));
+        const exp = item.querySelector(".quiz-explain");
+        const correctExplain = item.getAttribute("data-explain") || "";
+
+        opts.forEach(function (btn) {
+          btn.addEventListener("click", function () {
+            const isRight = btn.getAttribute("data-correct") === "1";
+            opts.forEach(function (b) {
+              if (!isRight && b === btn) b.classList.add("is-wrong");
+              if (isRight) b.classList.remove("is-wrong");
+            });
+            playPageFlipSound();
+            if (isRight) {
+              btn.classList.add("is-correct");
+              solvedCorrect.add(idx);
+              if (exp) {
+                exp.className = "quiz-explain show good";
+                exp.innerHTML = "✅ <b>Chính xác!</b> " + correctExplain;
+              }
+            } else {
+              if (exp) {
+                exp.className = "quiz-explain show";
+                exp.innerHTML = "💡 <b>Gợi ý nhẹ (em chọn lại nhé!):</b> " + correctExplain;
+              }
+            }
+            updateScore();
+          });
+        });
+      });
+      updateScore();
+    });
+  }
+
   /* ---------------- Trò chơi lật thẻ ghép cặp 3D ---------------- */
   function initMemoryGame() {
     const container = document.getElementById("memoryGrid");
@@ -664,6 +711,7 @@
     initBookAndAudio();
     initCompleteButton();
     initSolutionToggles();
+    initGuidingQuiz();
     initMemoryGame();
     initInteractiveLabs();
     initOfflineAI();
